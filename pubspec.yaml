@@ -1,0 +1,28 @@
+name: badminton_replay
+description: 羽毛球视频回放分析 — 自动识别发球时刻，一键跳转
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  video_player: ^2.9.0
+  image_picker: ^1.1.0
+  sqflite: ^2.4.0
+  path_provider: ^2.1.0
+  path: ^1.9.0
+  image: ^4.5.0
+  provider: ^6.1.0
+  intl: ^0.20.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
